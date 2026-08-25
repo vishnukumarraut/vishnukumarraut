@@ -1,12 +1,9 @@
 <p align="center">
-  <img src="assets/coding-banner.png" width="100%" alt="Coding Banner" />
+  <img src="wwww.png" width="100%">
 </p>
 
-<p align="center">
-  <img src="GIF_LINK" width="100%" />
-</p>
 
-# Hey there, I'm Vishnu Kumar Raut 👋
+# Hey there, I'm Vishnu👋
 
 ## ✨ About Me — Vishnu Kumar Raut
 
@@ -110,6 +107,10 @@ A Machine Learning application that predicts loan approval based on applicant de
 
 <a href="https://github.com/vishnukumarraut">
 <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/vishnu-kumar-raut-a55295241/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </p>
