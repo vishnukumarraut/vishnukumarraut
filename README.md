@@ -87,6 +87,13 @@ A Machine Learning application that predicts loan approval based on applicant de
 
 🔗 **Repo:** https://github.com/vishnukumarraut/loan-predictor
 
+## 🚀 Latest Deployment
+
+| Resource | Link |
+|---|---|
+| 🌐 Live Demo | https://loan-predictor-new.onrender.com |
+| 💻 GitHub Repository | https://github.com/vishnukumarraut/loan-predictor_new |
+
 </div>
 
 </div>
